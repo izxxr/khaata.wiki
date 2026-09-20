@@ -3,7 +3,7 @@ Khaata is a cross platform personal finance tracker app focused around simplicit
 
 <br />
 <p align="center">
-  <image src=".github/collage.jpg" height="500" />
+  <image src="https://github.com/izxxr/khaata/blob/main/.github/collage.jpg?raw=true" height="500" />
 </p>
 <br />
 
